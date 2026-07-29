@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games | Gamers Malawi</title>
+    <link rel="stylesheet" href="../gamebox.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="../index.html"><span class="brand-icon">🎮</span> Gamers Malawi</a>
+            <nav class="nav-links">
+                <a href="games.html">Games</a>
+                <a href="tournaments.html">Tournaments</a>
+                <a href="updates.html">Updates</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-hero">
+                <div>
+                    <p class="eyebrow">Marketplace</p>
+                    <h1>Games for sale, ready for collection</h1>
+                    <p>Browse the latest games posted by sellers and local organizers. No digital delivery—just come collect in person.</p>
+                </div>
+                <div class="search-box">
+                    <input id="search-input" placeholder="Search by title, location or description">
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Available games</h2>
+                    <span class="status-chip">Pickup only</span>
+                </div>
+                <div id="game-list" class="card-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="../gamebox.js"></script>
+</body>
+</html>

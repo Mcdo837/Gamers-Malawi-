@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Gamers Malawi</title>
+    <link rel="stylesheet" href="gamebox.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html"><span class="brand-icon">🎮</span> Gamers Malawi</a>
+            <nav class="nav-links">
+                <a href="other pages/games.html">Games</a>
+                <a href="other pages/tournaments.html">Tournaments</a>
+                <a href="other pages/updates.html">Updates</a>
+                <a class="pill" href="admin.html">Admin</a>
+                <a class="pill ghost" href="media.html">Image Library</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-hero">
+                <div>
+                    <p class="eyebrow">Control center</p>
+                    <h1>Publish new tournaments, updates, and games</h1>
+                    <p>This admin panel is ready for Firebase integration. Add content here and it will be stored locally and synced when Firebase is available.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="form-card">
+                    <form id="content-form" class="form-grid">
+                        <label>
+                            Content type
+                            <select name="entryType">
+                                <option value="game">Game</option>
+                                <option value="tournament">Tournament</option>
+                                <option value="update">Update</option>
+                            </select>
+                        </label>
+                        <label>
+                            Title
+                            <input name="title" placeholder="Enter a title">
+                        </label>
+                        <label>
+                            Description
+                            <textarea name="description" rows="4" placeholder="Write a short description"></textarea>
+                        </label>
+                        <label>
+                            Image URL
+                            <input name="image" placeholder="Paste a remote image URL">
+                        </label>
+                        <label>
+                            Price
+                            <input name="price" placeholder="Only for games">
+                        </label>
+                        <label>
+                            Location
+                            <input name="location" placeholder="City or venue">
+                        </label>
+                        <label>
+                            Date
+                            <input name="date" placeholder="YYYY-MM-DD or event date">
+                        </label>
+                        <div class="form-actions">
+                            <button type="submit">Publish content</button>
+                            <button type="button" id="reset-editor">Clear form</button>
+                        </div>
+                    </form>
+                    <p id="form-status" class="eyebrow"></p>
+                </div>
+
+                <div class="preview-card">
+                    <div class="section-heading">
+                        <h2>Recent preview</h2>
+                        <span class="status-chip">Instant preview</span>
+                    </div>
+                    <div id="preview-list" class="preview-list"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="gamebox.js"></script>
+</body>
+</html>

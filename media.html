@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Library | Gamers Malawi</title>
+    <link rel="stylesheet" href="gamebox.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html"><span class="brand-icon">🎮</span> Gamers Malawi</a>
+            <nav class="nav-links">
+                <a href="other pages/games.html">Games</a>
+                <a href="other pages/tournaments.html">Tournaments</a>
+                <a href="other pages/updates.html">Updates</a>
+                <a class="pill" href="admin.html">Admin</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-hero">
+                <div>
+                    <p class="eyebrow">Media library</p>
+                    <h1>Store image URLs for admin publishing</h1>
+                    <p>Use this as the simple media hub for the admin. Paste a public image URL and it will be stored in the browser for quick reuse.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="form-card">
+                    <form id="media-form" class="form-grid">
+                        <label>
+                            Image URL
+                            <input name="imageUrl" placeholder="https://example.com/image.jpg">
+                        </label>
+                        <button type="submit">Save image</button>
+                    </form>
+                    <p id="media-status" class="eyebrow"></p>
+                </div>
+
+                <div class="preview-card">
+                    <div class="section-heading">
+                        <h2>Saved images</h2>
+                        <span class="status-chip">Reusable links</span>
+                    </div>
+                    <div id="media-list" class="preview-list"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="gamebox.js"></script>
+</body>
+</html>

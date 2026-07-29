@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamers Malawi</title>
+    <meta name="description" content="A modern platform for Malawian gamers to discover games, updates, and tournaments.">
+    <link rel="stylesheet" href="gamebox.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html"><span class="brand-icon">🎮</span> Gamers Malawi</a>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="other pages/games.html">Games</a>
+                <a href="other pages/tournaments.html">Tournaments</a>
+                <a href="other pages/updates.html">Updates</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-copy">
+                    <p class="eyebrow">Malawi gaming hub</p>
+                    <h1>Everything gamers in Malawi need to know, all in one place.</h1>
+                    <p>Track fresh updates, discover games for sale, and join tournaments from across the country and abroad.</p>
+                    <div class="hero-actions">
+                        <a class="button primary" href="other pages/games.html">Browse games</a>
+                        <a class="button secondary" href="other pages/tournaments.html">See tournaments</a>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <p class="eyebrow">Live pulse</p>
+                    <ul id="home-pulse" class="pulse-list"></ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Trending now</h2>
+                    <a href="other pages/updates.html">See all updates</a>
+                </div>
+                <div id="featured-grid" class="card-grid"></div>
+            </section>
+
+            <section class="section split-layout">
+                <div class="panel">
+                    <div class="section-heading">
+                        <h2>Latest updates</h2>
+                        <a href="other pages/updates.html">Open feed</a>
+                    </div>
+                    <div id="latest-updates" class="stack-list"></div>
+                </div>
+                <div class="panel">
+                    <div class="section-heading">
+                        <h2>Upcoming tournaments</h2>
+                        <a href="other pages/tournaments.html">View all</a>
+                    </div>
+                    <div id="featured-tournaments" class="stack-list"></div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Games ready for pickup</h2>
+                    <a href="other pages/games.html">Browse marketplace</a>
+                </div>
+                <div id="game-showcase" class="card-grid"></div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Built for the next generation of Malawian gamers.</p>
+        </footer>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="gamebox.js"></script>
+</body>
+</html>

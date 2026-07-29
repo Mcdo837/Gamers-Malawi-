@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Updates | Gamers Malawi</title>
+    <link rel="stylesheet" href="../gamebox.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="../index.html"><span class="brand-icon">🎮</span> Gamers Malawi</a>
+            <nav class="nav-links">
+                <a href="games.html">Games</a>
+                <a href="tournaments.html">Tournaments</a>
+                <a href="updates.html">Updates</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-hero">
+                <div>
+                    <p class="eyebrow">News feed</p>
+                    <h1>Latest news for gamers in Malawi and abroad</h1>
+                    <p>Catch the newest launches, patch notes, and stories that matter to the community.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Latest updates</h2>
+                    <span class="status-chip">Fresh content</span>
+                </div>
+                <div id="updates-list" class="card-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="../gamebox.js"></script>
+</body>
+</html>
